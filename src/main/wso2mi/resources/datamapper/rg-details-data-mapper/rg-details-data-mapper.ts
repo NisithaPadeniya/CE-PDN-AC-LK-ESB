@@ -49,7 +49,7 @@ export function mapFunction(input: Root): OutputRoot {
     return {
         status: input.status,
         data: {
-            code: input.data.code,
+            code: "vision",
             name: input.data.name,
             description: input.data.metadata.description,
             primary_contact_person: input.data.metadata.primary_contact_person,
